@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from app.core.config import get_settings
-from app.models.log_models import DetectionResult, LogInput
+from backend.app.core.config import get_settings
+from backend.app.models.log_models import DetectionResult, LogInput
 from ml.inference.predict import InferenceEngine
 from ml.utils.feature_engineering import FeaturePipeline
 

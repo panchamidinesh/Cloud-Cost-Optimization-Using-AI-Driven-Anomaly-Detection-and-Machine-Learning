@@ -4,8 +4,8 @@ import logging
 
 from fastapi import APIRouter, HTTPException, status
 
-from app.models.log_models import DetectionResult, LogInput
-from app.services.anomaly_service import service
+from backend.app.models.log_models import DetectionResult, LogInput
+from backend.app.services.anomaly_service import service
 
 router = APIRouter()
 logger = logging.getLogger(__name__)

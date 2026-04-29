@@ -46,3 +46,12 @@ def generate_synthetic_logs(count: int = 1000, seed: int = 42) -> pd.DataFrame:
         )
 
     return pd.DataFrame(rows)
+
+if __name__ == "__main__":
+    df = generate_synthetic_logs(count=1000)
+    
+    import os
+    os.makedirs("data/processed", exist_ok=True)
+    
+    df.to_csv("data/processed/logs.csv", index=False)
+    print("Dataset generated at data/processed/logs.csv")
